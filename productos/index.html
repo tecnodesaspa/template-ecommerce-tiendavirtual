@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link as="style"
+    href="https://fonts.googleapis.com/css2?display=swap&amp;family=Public+Sans%3Awght%40400%3B500%3B600%3B700"
+    onload="this.rel='stylesheet'" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#13a4ec',
+            'background-light': '#f6f7f8',
+            'background-dark': '#101c22',
+          },
+          fontFamily: {
+            display: ['Public Sans'],
+          },
+          borderRadius: { DEFAULT: '0.25rem', lg: '0.5rem', xl: '0.75rem', full: '9999px' },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <title>TiendaVirtual</title>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+  <div class="flex h-auto min-h-screen w-full flex-col">
+    <div class="flex h-full grow flex-col">
+      <header class="bg-background-light dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-20 shadow-sm">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <div class="flex items-center gap-8">
+            <a class="flex items-center gap-2 text-gray-900 dark:text-white" href="/template-ecommerce-tiendavirtual/">
+              <span class="material-symbols-outlined text-primary text-3xl"> store </span>
+              <span class="text-xl font-bold">TiendaVirtual</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-6" id="navMenu">
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/">Inicio</a>
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/productos/">Productos</a>
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/nosotros/">Sobre nosotros</a>
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/contacto/">Contacto</a>
+            </nav>
+          </div>
+          <div class="flex items-center gap-4">
+            <a href="/template-ecommerce-tiendavirtual/carrito/"
+              class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors relative">
+              <span class="material-symbols-outlined"> shopping_cart </span>
+              <span
+                class="absolute -top-1 -right-1 bg-primary text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">2</span>
+            </a>
+            <a href="/template-ecommerce-tiendavirtual/perfil/">
+              <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC-NroEc3eMxYsYcF0e5_KY9r0fqohI39zuFlgnzqJtRpHe2ua-qVd0qmLmb-VRP3MOxh12fu775FQjDcPYV-dWppztGARWCnd07dyIrCdURMllKfsqPLsgfqIuKuFVcq2yaHuSDOUrr8whaQ1NVHu0nGVMWh-3LQenrsj0HeAFGEFLM0xkVculIsCfsQbbF5MN80xoQbXlY_nM42LIrxiIt7WBsU87cEeBWOHTYa_r7O_lgNSJWvwV6FZMJyWftX74zPE5D4aHwZo");'>
+              </div>
+            </a>
+            <button class="md:hidden text-gray-900 dark:text-white" id="btnMenu">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+      <main class="flex-1 px-4 sm:px-6 lg:px-8 py-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-4 gap-8">
+          <aside class="lg:col-span-1">
+            <div class="space-y-6">
+              <div>
+                <label class="sr-only" for="search">Buscar productos</label>
+                <div class="relative">
+                  <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
+                    <span class="material-symbols-outlined text-slate-400"> search </span>
+                  </div>
+                  <input
+                    class="block w-full rounded-lg border-slate-300 dark:border-slate-700 bg-background-light dark:bg-background-dark py-2 pl-10 pr-3 text-sm placeholder:text-slate-400 focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary"
+                    id="search" name="search" placeholder="Buscar productos" type="search" />
+                </div>
+              </div>
+              <div>
+                <h3 class="text-base font-semibold text-slate-900 dark:text-white mb-3">Categorías</h3>
+                <div class="space-y-2">
+                  <button
+                    class="w-full flex justify-between items-center text-left p-2 rounded hover:bg-slate-200 dark:hover:bg-slate-800">
+                    <span>Juguetes</span>
+                    <span class="material-symbols-outlined text-sm"> expand_more </span>
+                  </button>
+                  <button
+                    class="w-full flex justify-between items-center text-left p-2 rounded hover:bg-slate-200 dark:hover:bg-slate-800">
+                    <span>Ropa</span>
+                    <span class="material-symbols-outlined text-sm"> expand_more </span>
+                  </button>
+                  <button
+                    class="w-full flex justify-between items-center text-left p-2 rounded hover:bg-slate-200 dark:hover:bg-slate-800">
+                    <span>Hogar</span>
+                    <span class="material-symbols-outlined text-sm"> expand_more </span>
+                  </button>
+                </div>
+              </div>
+              <div>
+                <h3 class="text-base font-semibold text-slate-900 dark:text-white mb-3">Rango de precios</h3>
+                <div class="space-y-4">
+                  <div class="relative w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-full">
+                    <div class="absolute h-2 bg-primary rounded-full" style="left: 20%; width: 60%"></div>
+                    <div
+                      class="absolute -top-1.5 w-5 h-5 bg-white dark:bg-slate-600 border-2 border-primary rounded-full cursor-pointer"
+                      style="left: 20%"></div>
+                    <div
+                      class="absolute -top-1.5 w-5 h-5 bg-white dark:bg-slate-600 border-2 border-primary rounded-full cursor-pointer"
+                      style="left: 80%"></div>
+                  </div>
+                  <div class="flex justify-between text-sm text-slate-500 dark:text-slate-400">
+                    <span>$10</span>
+                    <span>$100</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
+          <div class="lg:col-span-3">
+            <h2 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white mb-6">Productos</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-x-6 gap-y-10">
+              <div class="group relative">
+                <div class="aspect-square w-full overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800">
+                  <img alt="Peluche de oso"
+                    class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAp_MJJhj0CJRn0nmj98J-fQvTeNxg3hXmBqWskeoo9_kfEwHc7sMg1e99quJLQyP1F0t9yuIuEuJoMQXim1bnX2_MUwAR6gnAYSgGWQpfzdLzo5i7NrTPN-V0SrOml4th9a15XnWOTxXC3eIBNC8UGeSwPOMhFY_k8IVc-pyRuhCn-XTsfsarDJVeHl1_NaaITcyNJefEgLi3U7twXJ56_5aXpJXeivBufctAGUtviY1cfF_yqyHFmRW_Q8FH8Ocmf1CdjB2ya2YQ" />
+                </div>
+                <div class="mt-4 flex justify-between">
+                  <div>
+                    <h3 class="text-sm text-slate-700 dark:text-slate-300">
+                      <a href="/template-ecommerce-tiendavirtual/detalle-producto"> <span aria-hidden="true" class="absolute inset-0"></span>Peluche de oso </a>
+                    </h3>
+                  </div>
+                  <p class="text-sm font-medium text-slate-900 dark:text-white">$25</p>
+                </div>
+              </div>
+              <div class="group relative">
+                <div class="aspect-square w-full overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800">
+                  <img alt="Camiseta estampada"
+                    class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfmv_LBymwvUArZyfMnXSh7w6Gv8_17BEYuJojTETZk-HiADT4eW8Il6_AGmQGGFqiWzJSi5n4X9dwHPuXJo89RARN2K1lHMvgwg20F8b5W3orwHWNRpIgCUULxYa1SPR-sbzHRjMq6VuPVKvVlz6yiddhr8wt3NCK-jP_326dnj2rb94ecesE6HDGiMeHpu3YyHUwW1JYPZ3LSqf_ESIsDVrJpfuZdKWJUWOtm4bppW5fq3Fu4jGaMesx3R6ZKFdy_EmsXbONRTM" />
+                </div>
+                <div class="mt-4 flex justify-between">
+                  <div>
+                    <h3 class="text-sm text-slate-700 dark:text-slate-300">
+                      <a href="/template-ecommerce-tiendavirtual/detalle-producto"> <span aria-hidden="true" class="absolute inset-0"></span>Camiseta estampada </a>
+                    </h3>
+                  </div>
+                  <p class="text-sm font-medium text-slate-900 dark:text-white">$15</p>
+                </div>
+              </div>
+              <div class="group relative">
+                <div class="aspect-square w-full overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800">
+                  <img alt="Juego de sábanas"
+                    class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_7lO8f_toAavZLGjuq6rmeZAkBxNhjimRZDu-_RFchaNf_x4K7Az5JNTMkMDGm3yX5YOH7ldwOjZ1O9kSv12zA64a0u8R5L0VkgVe3Jd6c2K1D9Kl41jY-8KCDX8cUOJToZxhec9EkvIbtZArWQO75D1KumQY97plsgajxFABGUkApb9TURIP46eCNt6awLkK1sKLYf-mVLLp9VaWSHZxodcmhhzNauZYq39JW267w5ipeuV6HpBLpexiL3FiPlwe0L-dTzvRdP4" />
+                </div>
+                <div class="mt-4 flex justify-between">
+                  <div>
+                    <h3 class="text-sm text-slate-700 dark:text-slate-300">
+                      <a href="/template-ecommerce-tiendavirtual/detalle-producto"> <span aria-hidden="true" class="absolute inset-0"></span>Juego de sábanas </a>
+                    </h3>
+                  </div>
+                  <p class="text-sm font-medium text-slate-900 dark:text-white">$50</p>
+                </div>
+              </div>
+              <div class="group relative">
+                <div class="aspect-square w-full overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800">
+                  <img alt="Coche de juguete"
+                    class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMAnbWb-nwa6ZezdQ1ZXd-rH4R6U5klpVc-BlQpo9JbWQN5OMJ3u7aB7iH2cWueUBYpODur6BLrELjmR7VHaqtDohDigFObOTqvy8yzvcCEh72-hRDIVkbfsufTMzVHn28-_bu4TD0ornughHQpcnja3aI5ElGVin8ESL4likA-A1Ro5JuOr25_8Rw1hE-kxsQfic-KBUj4ebSWjm5A-6fhMLX8zZwwbeF8G3CnFD9BzPh4MihJLtpSAkvxAD5O3QZQT5SUlm1Gks" />
+                </div>
+                <div class="mt-4 flex justify-between">
+                  <div>
+                    <h3 class="text-sm text-slate-700 dark:text-slate-300">
+                      <a href="/template-ecommerce-tiendavirtual/detalle-producto"> <span aria-hidden="true" class="absolute inset-0"></span>Coche de juguete </a>
+                    </h3>
+                  </div>
+                  <p class="text-sm font-medium text-slate-900 dark:text-white">$20</p>
+                </div>
+              </div>
+              <div class="group relative">
+                <div class="aspect-square w-full overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800">
+                  <img alt="Vestido de verano"
+                    class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFqmX-z9B26qtFuJz9q4iZxK5Q4jmK6_eV9DrrsiJgxTXN8eSbRxV_uE6hxeOYjK1VIv9mNrxjNs6Auvf3iScDnhIWCWo8yf0t-V1lqd3h0ha2666jrmZDVZdtsXFv3o_F3erCZXUh9gaZuXmCBcdXXpO7h6OWXPdzDfDep13Hg-oNQv5x5kqeaJrulgQGWI-2sEfKI0sd1YfVvbZxupyJvQuOc_40A-xoEzFyESbLVjLHagI7UYc_QoFcU_vcNB5Qf88RiYR6AcY" />
+                </div>
+                <div class="mt-4 flex justify-between">
+                  <div>
+                    <h3 class="text-sm text-slate-700 dark:text-slate-300">
+                      <a href="/template-ecommerce-tiendavirtual/detalle-producto"> <span aria-hidden="true" class="absolute inset-0"></span>Vestido de verano </a>
+                    </h3>
+                  </div>
+                  <p class="text-sm font-medium text-slate-900 dark:text-white">$30</p>
+                </div>
+              </div>
+              <div class="group relative">
+                <div class="aspect-square w-full overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800">
+                  <img alt="Lámpara de mesa"
+                    class="h-full w-full object-cover object-center group-hover:opacity-75 transition-opacity"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjrsmgzxSEUKXzOL6goMWzgZHouLKAzwogaViLkaCWsqOc35B8Ho6bEobXrPU-zNo62NPmVtfn2SO_yHu8NxgPg-f05Bjj7iTaMdVb6oB6SiexKq6Q_SfhPhF2Z5qII37OaVM9NLXye6Q5P69y7DB5y5s39jazFq-oECeXhXwV_pWc6PqtavRqHwCD_5PGTikbmA6XiecQJZH3TDI3E7b9K0KHOzRwFU2D79AytnvuYkz84K_Ac75oIa-K7pBwY2lNwbQNyHcoOOs" />
+                </div>
+                <div class="mt-4 flex justify-between">
+                  <div>
+                    <h3 class="text-sm text-slate-700 dark:text-slate-300">
+                      <a href="/template-ecommerce-tiendavirtual/detalle-producto"> <span aria-hidden="true" class="absolute inset-0"></span>Lámpara de mesa </a>
+                    </h3>
+                  </div>
+                  <p class="text-sm font-medium text-slate-900 dark:text-white">$40</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="../main.js"></script>
+</body>
+
+</html>

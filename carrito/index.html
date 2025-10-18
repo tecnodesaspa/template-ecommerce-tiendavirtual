@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>TiendaVirtual</title>
+    <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13a4ec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect" />
+    <link as="style"
+        href="https://fonts.googleapis.com/css2?display=swap&amp;family=Public+Sans%3Awght%40400%3B500%3B700%3B900"
+        onload="this.rel='stylesheet'" rel="stylesheet" />
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+    <div class="flex flex-col min-h-screen">
+        <header class="bg-background-light dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-20 shadow-sm">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-16">
+                    <div class="flex items-center gap-8">
+                        <a class="flex items-center gap-2 text-gray-900 dark:text-white" href="/template-ecommerce-tiendavirtual/">
+                            <span class="material-symbols-outlined text-primary text-3xl"> store </span>
+                            <span class="text-xl font-bold">TiendaVirtual</span>
+                        </a>
+                        <nav class="hidden md:flex items-center gap-6" id="navMenu">
+                            <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/">Inicio</a>
+                            <a class="text-sm font-medium hover:text-primary transition-colors"
+                                href="/template-ecommerce-tiendavirtual/productos/">Productos</a>
+                            <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/nosotros/">Sobre
+                                nosotros</a>
+                            <a class="text-sm font-medium hover:text-primary transition-colors"
+                                href="/template-ecommerce-tiendavirtual/contacto/">Contacto</a>
+                        </nav>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <a href="/template-ecommerce-tiendavirtual/carrito/"
+                            class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors relative">
+                            <span class="material-symbols-outlined"> shopping_cart </span>
+                            <span
+                                class="absolute -top-1 -right-1 bg-primary text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">2</span>
+                        </a>
+                        <a href="/template-ecommerce-tiendavirtual/perfil/">
+                            <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC-NroEc3eMxYsYcF0e5_KY9r0fqohI39zuFlgnzqJtRpHe2ua-qVd0qmLmb-VRP3MOxh12fu775FQjDcPYV-dWppztGARWCnd07dyIrCdURMllKfsqPLsgfqIuKuFVcq2yaHuSDOUrr8whaQ1NVHu0nGVMWh-3LQenrsj0HeAFGEFLM0xkVculIsCfsQbbF5MN80xoQbXlY_nM42LIrxiIt7WBsU87cEeBWOHTYa_r7O_lgNSJWvwV6FZMJyWftX74zPE5D4aHwZo");'>
+                            </div>
+                        </a>
+                        <button class="md:hidden text-gray-900 dark:text-white" id="btnMenu">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white dark:bg-gray-800/50 p-6 sm:p-8 rounded-lg shadow-md">
+                    <div
+                        class="flex items-center justify-between mb-8 border-b border-gray-200 dark:border-gray-700 pb-4">
+                        <h1 class="text-3xl sm:text-4xl font-extrabold text-gray-900 dark:text-white">Carrito de compras
+                        </h1>
+                        <div class="flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
+                            <span class="material-symbols-outlined">shopping_cart</span>
+                            <span class="font-semibold text-primary">Carrito</span>
+                            <span
+                                class="material-symbols-outlined text-gray-400 dark:text-gray-600">chevron_right</span>
+                            <span>Envío</span>
+                            <span
+                                class="material-symbols-outlined text-gray-400 dark:text-gray-600">chevron_right</span>
+                            <span>Pago</span>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                        <div class="lg:col-span-2 space-y-4">
+                            <div class="flex items-center bg-white dark:bg-background-dark/50 rounded-lg p-4 shadow-sm">
+                                <img alt="Camiseta" class="h-20 w-20 rounded object-cover mr-4"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRH8Xd-TZfbvLjgVZeA1VhSSJAA5wm-pzU8Ri6fXDDemhvdzhmwlGb9KcjySyOnpYTB6o7k7rLg92eqAHp0NGr4aBjqepoHwCGP8cngi5VJq6Pol-5L5FCzNoGdjcYnDMFtOmARvPcVIBOivsBVwR7GPsmmZOp0uQ_SS4Ahu4XO508X5UFdOMlLS_PcMSbTsMc3FqeHvp0dQbe2n_dNunJrCJWVY_MLFafzJYfvQ317_fnSMWjQAsob90tFWfJycXDFdOUZXW3Vng" />
+                                <div class="flex-grow">
+                                    <h2 class="font-semibold text-gray-800 dark:text-gray-100">Camiseta de algodón
+                                        orgánico
+                                    </h2>
+                                    <p class="text-sm text-gray-500 dark:text-gray-400">Talla: M</p>
+                                    <div class="flex items-center mt-2">
+                                        <span class="text-sm text-gray-500 dark:text-gray-400 mr-2">Cantidad:</span>
+                                        <div
+                                            class="flex items-center border border-gray-200 dark:border-gray-700 rounded">
+                                            <button
+                                                class="px-2 py-1 text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-primary/20">-</button>
+                                            <span class="px-3 py-1">2</span>
+                                            <button
+                                                class="px-2 py-1 text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-primary/20">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <p class="font-semibold text-gray-800 dark:text-gray-100">$30.00</p>
+                                    <button class="text-sm text-red-500 hover:text-red-700 mt-2">Eliminar</button>
+                                </div>
+                            </div>
+                            <div class="flex items-center bg-white dark:bg-background-dark/50 rounded-lg p-4 shadow-sm">
+                                <img alt="Bloques de construcción" class="h-20 w-20 rounded object-cover mr-4"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqTmqqRIv0u8fI-Y54W7EGnfAM_ZMC9xIVWE5BMlKrHozHtHaxO9rvpe3Tgzh0oXeVigDQVnOVT6rMGAbbEl0muXnMannBzS1H33FJTsz0CHErEJZCyKeyXqn2hhAhfKk6eeV4y_OYDxmtfVrPkDaHWId71Arm7qmCBwt6eSF4MSyJvRaNibtj8fYp3K_owRsUFWDS0Q5KQW10hoJiueLxb2qgUVw7t8OTCqxyGi73V_F3dKv4cqJ_K7pH6_PFWfDV79IAiFYLL-w" />
+                                <div class="flex-grow">
+                                    <h2 class="font-semibold text-gray-800 dark:text-gray-100">Set de bloques de
+                                        construcción</h2>
+                                    <p class="text-sm text-gray-500 dark:text-gray-400">Juguete educativo</p>
+                                    <div class="flex items-center mt-2">
+                                        <span class="text-sm text-gray-500 dark:text-gray-400 mr-2">Cantidad:</span>
+                                        <div
+                                            class="flex items-center border border-gray-200 dark:border-gray-700 rounded">
+                                            <button
+                                                class="px-2 py-1 text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-primary/20">-</button>
+                                            <span class="px-3 py-1">1</span>
+                                            <button
+                                                class="px-2 py-1 text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-primary/20">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <p class="font-semibold text-gray-800 dark:text-gray-100">$25.00</p>
+                                    <button class="text-sm text-red-500 hover:text-red-700 mt-2">Eliminar</button>
+                                </div>
+                            </div>
+                            <div class="flex items-center bg-white dark:bg-background-dark/50 rounded-lg p-4 shadow-sm">
+                                <img alt="Libro de cuentos" class="h-20 w-20 rounded object-cover mr-4"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnPYp5RyEK_OfaHUd4-x9t9kOHmXSxz7--VwPc1qs0GB_tbcrtmdAAUT0X6p6L6ouTdzFsOw-RAZMe3jO897SgLlHY6sUK5mz5qfu-X10s-23ykjgkx7QGkBOZJmUEirEu12PqCFcAkuXDt6ZrvVU7ZpMZaNjFykRMxhWvq2fbymOuWt9AJvKXz1MNC4Kkp1tWlkJZ4JWeIzUrmfkjb4riiYd1igMyIJsFOAmUTUq7AJdFPeH2i8ZH0R1dKdboPS6d4tashTjIC-4" />
+                                <div class="flex-grow">
+                                    <h2 class="font-semibold text-gray-800 dark:text-gray-100">Libro de cuentos
+                                        ilustrado
+                                    </h2>
+                                    <p class="text-sm text-gray-500 dark:text-gray-400">Para niños</p>
+                                    <div class="flex items-center mt-2">
+                                        <span class="text-sm text-gray-500 dark:text-gray-400 mr-2">Cantidad:</span>
+                                        <div
+                                            class="flex items-center border border-gray-200 dark:border-gray-700 rounded">
+                                            <button
+                                                class="px-2 py-1 text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-primary/20">-</button>
+                                            <span class="px-3 py-1">1</span>
+                                            <button
+                                                class="px-2 py-1 text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-primary/20">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <p class="font-semibold text-gray-800 dark:text-gray-100">$15.00</p>
+                                    <button class="text-sm text-red-500 hover:text-red-700 mt-2">Eliminar</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="lg:col-span-1">
+                            <div class="bg-white dark:bg-background-dark/50 rounded-lg shadow-sm p-6">
+                                <h2 class="text-xl font-bold text-gray-900 dark:text-white mb-4">Resumen del Pedido</h2>
+                                <div class="space-y-3">
+                                    <div class="flex justify-between text-sm text-gray-600 dark:text-gray-300">
+                                        <span>Subtotal</span>
+                                        <span>$70.00</span>
+                                    </div>
+                                    <div class="flex justify-between text-sm text-gray-600 dark:text-gray-300">
+                                        <span>Envío</span>
+                                        <span>$5.00</span>
+                                    </div>
+                                    <div class="flex justify-between text-sm text-gray-600 dark:text-gray-300">
+                                        <span>Impuestos</span>
+                                        <span>$5.60</span>
+                                    </div>
+                                </div>
+                                <div class="border-t border-gray-200 dark:border-gray-700 my-4"></div>
+                                <div class="flex justify-between font-bold text-gray-900 dark:text-white">
+                                    <span>Total</span>
+                                    <span>$80.60</span>
+                                </div>
+                                <button id="btnPay"
+                                    class="mt-6 w-full bg-primary text-white font-bold py-3 px-4 rounded-lg hover:bg-primary/90 transition-colors duration-300">
+                                    Finalizar Compra
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer class="bg-background-light dark:bg-background-dark/80 border-t border-gray-200 dark:border-gray-800">
+            <div
+                class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center text-sm text-gray-500 dark:text-gray-400">
+                <p>© 2025 Templates Market. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+    </div>
+    <script src="../main.js"></script>
+    <script>
+        document.getElementById("btnPay").addEventListener("click", () => {
+            window.location.href = "/template-ecommerce-tiendavirtual/envio/";
+        });
+    </script>
+</body>
+
+</html>

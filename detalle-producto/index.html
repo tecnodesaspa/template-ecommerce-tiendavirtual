@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect" />
+  <link as="style"
+    href="https://fonts.googleapis.com/css2?display=swap&amp;family=Public+Sans%3Awght%40400%3B500%3B700%3B900"
+    onload="this.rel='stylesheet'" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#13a4ec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            display: ["Public Sans"],
+          },
+          borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+        },
+      },
+    };
+  </script>
+  <title>TiendaVirtual</title>
+  <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display">
+  <div class="flex h-auto min-h-screen w-full flex-col">
+    <header class="bg-background-light dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-20 shadow-sm">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <div class="flex items-center gap-8">
+            <a class="flex items-center gap-2 text-gray-900 dark:text-white" href="/template-ecommerce-tiendavirtual/">
+              <span class="material-symbols-outlined text-primary text-3xl"> store </span>
+              <span class="text-xl font-bold">TiendaVirtual</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-6" id="navMenu">
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/">Inicio</a>
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/productos/">Productos</a>
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/nosotros/">Sobre nosotros</a>
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/contacto/">Contacto</a>
+            </nav>
+          </div>
+          <div class="flex items-center gap-4">
+            <a href="/template-ecommerce-tiendavirtual/carrito/"
+              class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors relative">
+              <span class="material-symbols-outlined"> shopping_cart </span>
+              <span
+                class="absolute -top-1 -right-1 bg-primary text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">2</span>
+            </a>
+            <a href="/template-ecommerce-tiendavirtual/perfil/">
+              <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC-NroEc3eMxYsYcF0e5_KY9r0fqohI39zuFlgnzqJtRpHe2ua-qVd0qmLmb-VRP3MOxh12fu775FQjDcPYV-dWppztGARWCnd07dyIrCdURMllKfsqPLsgfqIuKuFVcq2yaHuSDOUrr8whaQ1NVHu0nGVMWh-3LQenrsj0HeAFGEFLM0xkVculIsCfsQbbF5MN80xoQbXlY_nM42LIrxiIt7WBsU87cEeBWOHTYa_r7O_lgNSJWvwV6FZMJyWftX74zPE5D4aHwZo");'>
+              </div>
+            </a>
+            <button class="md:hidden text-gray-900 dark:text-white" id="btnMenu">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="container mx-auto flex-1 px-4 py-8 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 gap-12 lg:grid-cols-2">
+        <div class="flex flex-col gap-4">
+          <div class="aspect-w-4 aspect-h-3 h-full w-full overflow-hidden rounded-xl bg-cover bg-center"
+            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD9lwqfTZRxHgklDZyCNf08R-_Me05RHS4Iq60IBoElZHnIdK3ZQZNCO1WQCLcZ45_F1Zso3B85tppILo3bzYds3JPj6c0_wFKkebR3cWZXNWYeorSPBRTN5ZNM0wAiCXI2n8wuva_zRARrPx17G2IR8U--UJ_eS3O5U15TCT-RsikEXVoiCKVOIQ_XcBJCBJ2e3-NxOtReArsmE07vcHxaYDLTFt74lrrCn77O-2Gy5lFcmMaPe_7VAudxncgzdYeU60_7DujsYaw");'>
+          </div>
+        </div>
+        <div class="flex flex-col">
+          <div class="mb-4 text-sm text-neutral-500 dark:text-neutral-400">
+            <a class="hover:text-primary" href="/template-ecommerce-tiendavirtual/productos/">Categorías</a>
+            <span class="mx-2">/</span>
+            <span class="font-medium text-neutral-800 dark:text-neutral-200">Juguetes</span>
+          </div>
+          <h1 class="mb-2 text-3xl font-bold text-neutral-900 dark:text-white">Robot de Juguete Interactivo</h1>
+          <p class="mb-4 text-2xl font-semibold text-primary">$49.99</p>
+          <p class="mb-6 text-neutral-600 dark:text-neutral-300">
+            Este robot interactivo ofrece horas de diversión educativa para niños de todas las edades. Con múltiples
+            modos de juego, desde programación básica hasta desafíos de
+            resolución de problemas, este robot es el compañero perfecto para el aprendizaje STEM.
+          </p>
+          <div class="mb-6 flex items-center gap-4">
+            <label class="text-sm font-medium text-neutral-700 dark:text-neutral-300" for="quantity">Cantidad:</label>
+            <select
+              class="rounded-lg border-neutral-300 bg-background-light py-2 pl-3 pr-10 text-base focus:border-primary focus:outline-none focus:ring-primary dark:border-neutral-600 dark:bg-background-dark dark:text-white"
+              id="quantity">
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+            </select>
+          </div>
+          <button
+            class="flex w-full max-w-xs items-center justify-center gap-2 rounded-lg bg-primary px-6 py-3 text-base font-bold text-white shadow-md transition-transform hover:scale-105">
+            <span class="material-symbols-outlined"> add_shopping_cart </span>
+            Añadir al Carrito
+          </button>
+        </div>
+      </div>
+      <div class="mt-16">
+        <h2 class="mb-6 text-2xl font-bold text-neutral-900 dark:text-white">Productos Relacionados</h2>
+        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+          <div name="product"
+            class="group flex flex-col overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg dark:bg-neutral-800/50">
+            <div class="aspect-h-1 aspect-w-1 w-full">
+              <div class="h-40 w-full bg-cover bg-center transition-transform group-hover:scale-105"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCjQ4FEIpGsOneExeVxeIXewlH_9sjprLippaWX2of9ICBpyCryiOp5eQp5IuvQiGfSP9Be78jdb589e6dMIdn6HU1vi6ORBKTC1MHMx6eeqbesTbBWyq2fmdwIEnS9iIktWSsGjk9VCHCRmwId5w2VDqbRiZ3I27IGujTAUkzDBwK2FvzGZ_79Cqal821-rKSNrqfwWo4_nYHl_HcQB8N3CEdF05UnWyF98it6Ni8ArQrd8bc644G0CbwEU7_J_ugoGXdMf52jiXk");'>
+              </div>
+            </div>
+            <div class="p-4">
+              <h3 class="text-base font-medium text-neutral-800 dark:text-white">Coche de Carreras</h3>
+              <p class="mt-1 text-sm text-primary">$29.99</p>
+            </div>
+          </div>
+          <div name="product"
+            class="group flex flex-col overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg dark:bg-neutral-800/50">
+            <div class="aspect-h-1 aspect-w-1 w-full">
+              <div class="h-40 w-full bg-cover bg-center transition-transform group-hover:scale-105"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAQkPcDsZqI26Zwg2RyLRUUeVdkuVPhYVvuaRd1mxtRXC0t60dg_YcKJtRSqTo3O760VijcB1hWQ8YkATiSfk90CREJMlFItlhJRfQr07qPNQEkxCrB4DUHFQG7x9WWWNO9cCaFKelzzl_T2rAK_WdJwkO_c9lkbH5fNUiKJ5LqCancUyjacLGaCmxOZQwWzi5RakNJ6ghssw7TkOCoCqcNQGQFYlnOiha1yZeIQ3gFEL3p59fY1ESKJuO6ZKxSyppHtRz-D3IdukU");'>
+              </div>
+            </div>
+            <div class="p-4">
+              <h3 class="text-base font-medium text-neutral-800 dark:text-white">Bloques de Construcción</h3>
+              <p class="mt-1 text-sm text-primary">$19.99</p>
+            </div>
+          </div>
+          <div name="product"
+            class="group flex flex-col overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg dark:bg-neutral-800/50">
+            <div class="aspect-h-1 aspect-w-1 w-full">
+              <div class="h-40 w-full bg-cover bg-center transition-transform group-hover:scale-105"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAGHHgEst1Boh0rb_w_bzl9bZyjUHK23F2nXqGB9EUg_QvZWuPfqr2JaaoBvjP-0dOttIYAN5YXRwoM0GzO0bYJrKN_-_-jT37axgL5tgS0Ry5gZ15SHs7p7sRl0Ne2JSHKvwNchVL3XXmhnhqOZ3dMgT1j5KiVop1Ze4lndB0n-_xnHl3t7_dNKMPA5uP6ROJx1TfNzjF4p7yoXnJ7h6Tl3KeUUxXwsHHg0KnRwfpUz0dEjw6x3xq4ZtfRDCz7nHVnm3WyqfB9Zk4");'>
+              </div>
+            </div>
+            <div class="p-4">
+              <h3 class="text-base font-medium text-neutral-800 dark:text-white">Muñeca de Moda</h3>
+              <p class="mt-1 text-sm text-primary">$34.99</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../main.js"></script>
+  <script>
+    document.getElementsByName("product").forEach((product) => {
+      product.style.cursor = "pointer";
+      product.addEventListener("click", () => {
+        window.location.href = "/template-ecommerce-tiendavirtual/detalle-producto/";
+      });
+    });
+  </script>
+</body>
+
+</html>

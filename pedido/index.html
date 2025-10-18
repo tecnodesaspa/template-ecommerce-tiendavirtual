@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>TiendaVirtual</title>
+  <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#13a4ec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            display: ["Public Sans"],
+          },
+          borderRadius: {
+            DEFAULT: "0.25rem",
+            lg: "0.5rem",
+            xl: "0.75rem",
+            full: "9999px",
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark text-black dark:text-white">
+  <div class="flex flex-col min-h-screen">
+    <header class="bg-background-light dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-20 shadow-sm">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <div class="flex items-center gap-8">
+            <a class="flex items-center gap-2 text-gray-900 dark:text-white" href="/template-ecommerce-tiendavirtual/">
+              <span class="material-symbols-outlined text-primary text-3xl"> store </span>
+              <span class="text-xl font-bold">TiendaVirtual</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-6" id="navMenu">
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/">Inicio</a>
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/productos/">Productos</a>
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/nosotros/">Sobre
+                nosotros</a>
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/contacto/">Contacto</a>
+            </nav>
+          </div>
+          <div class="flex items-center gap-4">
+            <a href="/template-ecommerce-tiendavirtual/carrito/"
+              class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors relative">
+              <span class="material-symbols-outlined"> shopping_cart </span>
+              <span
+                class="absolute -top-1 -right-1 bg-primary text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">2</span>
+            </a>
+            <a href="/template-ecommerce-tiendavirtual/perfil/">
+              <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC-NroEc3eMxYsYcF0e5_KY9r0fqohI39zuFlgnzqJtRpHe2ua-qVd0qmLmb-VRP3MOxh12fu775FQjDcPYV-dWppztGARWCnd07dyIrCdURMllKfsqPLsgfqIuKuFVcq2yaHuSDOUrr8whaQ1NVHu0nGVMWh-3LQenrsj0HeAFGEFLM0xkVculIsCfsQbbF5MN80xoQbXlY_nM42LIrxiIt7WBsU87cEeBWOHTYa_r7O_lgNSJWvwV6FZMJyWftX74zPE5D4aHwZo");'>
+              </div>
+            </a>
+            <button class="md:hidden text-gray-900 dark:text-white" id="btnMenu">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+      <div class="max-w-4xl mx-auto">
+        <div class="mb-8">
+          <div class="flex items-center text-sm text-black/60 dark:text-white/60 space-x-2">
+            <a class="hover:text-primary" href="/template-ecommerce-tiendavirtual/perfil/">Perfil</a>
+            <span>/</span>
+            <span class="font-medium text-black dark:text-white">Pedido #12345</span>
+          </div>
+        </div>
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-8">
+          <div>
+            <h1 class="text-3xl font-bold text-black dark:text-white">Pedido #12345</h1>
+            <p class="text-black/60 dark:text-white/60 mt-1">Realizado el 15 de marzo de 2024</p>
+          </div>
+          <div class="mt-4 md:mt-0">
+            <span
+              class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-primary/20 text-primary">
+              <span class="material-symbols-outlined text-base mr-1.5"> local_shipping </span>
+              Enviado
+            </span>
+          </div>
+        </div>
+        <div class="space-y-12">
+          <div class="bg-background-light dark:bg-background-dark/50 rounded-lg shadow-sm p-6">
+            <h2 class="text-xl font-bold mb-4">Productos</h2>
+            <div class="flow-root">
+              <div class="-mx-6 -my-4 overflow-x-auto">
+                <div class="inline-block min-w-full align-middle">
+                  <table class="min-w-full divide-y divide-black/10 dark:divide-white/10">
+                    <thead>
+                      <tr>
+                        <th class="py-3.5 pl-6 pr-3 text-left text-sm font-semibold text-black dark:text-white"
+                          scope="col">Producto</th>
+                        <th class="px-3 py-3.5 text-left text-sm font-semibold text-black dark:text-white" scope="col">
+                          Cantidad</th>
+                        <th class="px-3 py-3.5 text-left text-sm font-semibold text-black dark:text-white" scope="col">
+                          Precio</th>
+                        <th
+                          class="relative py-3.5 pl-3 pr-6 text-right text-sm font-semibold text-black dark:text-white"
+                          scope="col">Total</th>
+                      </tr>
+                    </thead>
+                    <tbody class="divide-y divide-black/5 dark:divide-white/5">
+                      <tr>
+                        <td class="whitespace-nowrap py-4 pl-6 pr-3 text-sm font-medium text-black dark:text-white">
+                          Peluche de oso</td>
+                        <td class="whitespace-nowrap px-3 py-4 text-sm text-black/80 dark:text-white/80">2</td>
+                        <td class="whitespace-nowrap px-3 py-4 text-sm text-black/80 dark:text-white/80">$15.00</td>
+                        <td
+                          class="whitespace-nowrap py-4 pl-3 pr-6 text-sm text-right text-black/80 dark:text-white/80">
+                          $30.00</td>
+                      </tr>
+                      <tr>
+                        <td class="whitespace-nowrap py-4 pl-6 pr-3 text-sm font-medium text-black dark:text-white">
+                          Camiseta estampada</td>
+                        <td class="whitespace-nowrap px-3 py-4 text-sm text-black/80 dark:text-white/80">1</td>
+                        <td class="whitespace-nowrap px-3 py-4 text-sm text-black/80 dark:text-white/80">$25.00</td>
+                        <td
+                          class="whitespace-nowrap py-4 pl-3 pr-6 text-sm text-right text-black/80 dark:text-white/80">
+                          $25.00</td>
+                      </tr>
+                      <tr>
+                        <td class="whitespace-nowrap py-4 pl-6 pr-3 text-sm font-medium text-black dark:text-white">
+                          Juego de sábanas</td>
+                        <td class="whitespace-nowrap px-3 py-4 text-sm text-black/80 dark:text-white/80">1</td>
+                        <td class="whitespace-nowrap px-3 py-4 text-sm text-black/80 dark:text-white/80">$40.00</td>
+                        <td
+                          class="whitespace-nowrap py-4 pl-3 pr-6 text-sm text-right text-black/80 dark:text-white/80">
+                          $40.00</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div class="bg-background-light dark:bg-background-dark/50 rounded-lg shadow-sm p-6">
+              <h2 class="text-xl font-bold mb-4">Información de envío</h2>
+              <dl class="divide-y divide-black/10 dark:divide-white/10">
+                <div class="py-3 flex justify-between text-sm">
+                  <dt class="text-black/60 dark:text-white/60">Nombre</dt>
+                  <dd class="text-black dark:text-white font-medium">Ana López</dd>
+                </div>
+                <div class="py-3 flex justify-between text-sm">
+                  <dt class="text-black/60 dark:text-white/60">Dirección</dt>
+                  <dd class="text-black dark:text-white font-medium text-right">Calle Principal 123, Apt. 4B</dd>
+                </div>
+                <div class="py-3 flex justify-between text-sm">
+                  <dt class="text-black/60 dark:text-white/60">Ciudad</dt>
+                  <dd class="text-black dark:text-white font-medium">Ciudad de México, 06000</dd>
+                </div>
+                <div class="py-3 flex justify-between text-sm">
+                  <dt class="text-black/60 dark:text-white/60">Número de seguimiento</dt>
+                  <dd class="text-primary font-medium">1Z1234567890</dd>
+                </div>
+              </dl>
+            </div>
+            <div class="bg-background-light dark:bg-background-dark/50 rounded-lg shadow-sm p-6">
+              <h2 class="text-xl font-bold mb-4">Resumen del pedido</h2>
+              <dl class="space-y-4">
+                <div class="flex justify-between text-sm">
+                  <dt class="text-black/60 dark:text-white/60">Subtotal</dt>
+                  <dd class="text-black dark:text-white">$95.00</dd>
+                </div>
+                <div class="flex justify-between text-sm">
+                  <dt class="text-black/60 dark:text-white/60">Envío</dt>
+                  <dd class="text-black dark:text-white">$5.00</dd>
+                </div>
+                <div class="flex justify-between text-sm">
+                  <dt class="text-black/60 dark:text-white/60">Impuestos</dt>
+                  <dd class="text-black dark:text-white">$10.00</dd>
+                </div>
+                <div class="border-t border-black/10 dark:border-white/10 my-4"></div>
+                <div class="flex justify-between text-base font-bold">
+                  <dt>Total</dt>
+                  <dd>$110.00</dd>
+                </div>
+              </dl>
+              <div class="mt-6">
+                <h3 class="text-lg font-bold mb-2">Método de pago</h3>
+                <div class="flex items-center gap-3 text-sm">
+                  <img alt="Visa" class="h-6"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGtS6ZgW9AMp4brysGFmohftJxTIp9PT6QHAzfXnfKEKNhvzRY8HqxyjpkgIcqitT7gXkS63ozWqlEugFg2z_tNMjHv79GAjoypvauCBHAoTV1vqiX_NJXvKfterkXDTekw1R2XTZUvLC03wraGYbT1LsTBnSToyN03HmRnEKdeKpoBL5rDkJVEmwd3vobv7qFJHB75Xx4jAvblwwd8LP6M-n-cpLJSqa2evQ1N3uMex_Et7QG6bqs7B8IWNrrG-JHSTZFHdrYS8g" />
+                  <span class="text-black/80 dark:text-white/80">Termina en 1234</span>
+                  <span class="text-black/60 dark:text-white/60">Expira 12/25</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../main.js"></script>
+</body>
+
+</html>

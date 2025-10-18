@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>TiendaVirtual</title>
+  <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#13a4ec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+            "surface-light": "#ffffff",
+            "surface-dark": "#1a2a33",
+            "muted-light": "#617c89",
+            "muted-dark": "#9ab3c0",
+            "border-light": "#dbe2e6",
+            "border-dark": "#3c4e57",
+            "text-light": "#111618",
+            "text-dark": "#ffffff",
+          },
+          fontFamily: {
+            display: ["Public Sans", "sans-serif"],
+          },
+          borderRadius: {
+            DEFAULT: "0.5rem",
+            lg: "0.75rem",
+            full: "9999px",
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    .form-input,
+    .form-select {
+      --tw-ring-color: theme(colors.primary);
+    }
+  </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+  <div class="flex flex-col min-h-screen">
+    <header class="bg-background-light dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-20 shadow-sm">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <div class="flex items-center gap-8">
+            <a class="flex items-center gap-2 text-gray-900 dark:text-white" href="/template-ecommerce-tiendavirtual/">
+              <span class="material-symbols-outlined text-primary text-3xl"> store </span>
+              <span class="text-xl font-bold">TiendaVirtual</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-6" id="navMenu">
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/">Inicio</a>
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/productos/">Productos</a>
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/nosotros/">Sobre nosotros</a>
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/contacto/">Contacto</a>
+            </nav>
+          </div>
+          <div class="flex items-center gap-4">
+            <a href="/template-ecommerce-tiendavirtual/carrito/"
+              class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors relative">
+              <span class="material-symbols-outlined"> shopping_cart </span>
+              <span
+                class="absolute -top-1 -right-1 bg-primary text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">2</span>
+            </a>
+            <a href="/template-ecommerce-tiendavirtual/perfil/">
+              <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC-NroEc3eMxYsYcF0e5_KY9r0fqohI39zuFlgnzqJtRpHe2ua-qVd0qmLmb-VRP3MOxh12fu775FQjDcPYV-dWppztGARWCnd07dyIrCdURMllKfsqPLsgfqIuKuFVcq2yaHuSDOUrr8whaQ1NVHu0nGVMWh-3LQenrsj0HeAFGEFLM0xkVculIsCfsQbbF5MN80xoQbXlY_nM42LIrxiIt7WBsU87cEeBWOHTYa_r7O_lgNSJWvwV6FZMJyWftX74zPE5D4aHwZo");'>
+              </div>
+            </a>
+            <button class="md:hidden text-gray-900 dark:text-white" id="btnMenu">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+      <div class="max-w-3xl mx-auto">
+        <div class="bg-surface-light dark:bg-surface-dark p-6 sm:p-8 rounded-lg shadow-sm">
+          <h2 class="text-3xl font-bold mb-1">Información de la cuenta</h2>
+          <p class="text-muted-light dark:text-muted-dark mb-8">Actualiza tus datos personales y direcciones.</p>
+          <form action="#" class="space-y-6" method="POST">
+            <div>
+              <h3 class="text-lg font-semibold border-b border-border-light dark:border-border-dark pb-3 mb-6">Datos
+                Personales</h3>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <label class="block text-sm font-medium mb-2" for="name">Nombre</label>
+                  <input autocomplete="name"
+                    class="form-input w-full bg-transparent border-border-light dark:border-border-dark rounded-lg focus:ring-primary focus:border-primary placeholder-muted-light dark:placeholder-muted-dark"
+                    id="name" name="name" placeholder="Tu nombre completo" type="text" />
+                </div>
+                <div>
+                  <label class="block text-sm font-medium mb-2" for="email">Correo electrónico</label>
+                  <input autocomplete="email"
+                    class="form-input w-full bg-transparent border-border-light dark:border-border-dark rounded-lg focus:ring-primary focus:border-primary placeholder-muted-light dark:placeholder-muted-dark"
+                    id="email" name="email" placeholder="tu@correo.com" type="email" />
+                </div>
+                <div>
+                  <label class="block text-sm font-medium mb-2" for="phone">Número de teléfono</label>
+                  <input autocomplete="tel"
+                    class="form-input w-full bg-transparent border-border-light dark:border-border-dark rounded-lg focus:ring-primary focus:border-primary placeholder-muted-light dark:placeholder-muted-dark"
+                    id="phone" name="phone" placeholder="+1 (555) 123-4567" type="tel" />
+                </div>
+              </div>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold border-b border-border-light dark:border-border-dark pb-3 mb-6">
+                Direcciones</h3>
+              <div class="space-y-6">
+                <div>
+                  <label class="block text-sm font-medium mb-2" for="shipping_address">Dirección de envío</label>
+                  <input autocomplete="shipping street-address"
+                    class="form-input w-full bg-transparent border-border-light dark:border-border-dark rounded-lg focus:ring-primary focus:border-primary placeholder-muted-light dark:placeholder-muted-dark"
+                    id="shipping_address" name="shipping_address" placeholder="Calle, número, ciudad, estado, C.P."
+                    type="text" />
+                </div>
+                <div>
+                  <label class="block text-sm font-medium mb-2" for="billing_address">Dirección de facturación</label>
+                  <div class="flex items-center gap-4">
+                    <input autocomplete="billing street-address"
+                      class="form-input w-full bg-transparent border-border-light dark:border-border-dark rounded-lg focus:ring-primary focus:border-primary placeholder-muted-light dark:placeholder-muted-dark"
+                      id="billing_address" name="billing_address" placeholder="Calle, número, ciudad, estado, C.P."
+                      type="text" />
+                  </div>
+                  <div class="mt-4 flex items-center">
+                    <input
+                      class="h-4 w-4 rounded border-border-light dark:border-border-dark text-primary focus:ring-primary bg-transparent"
+                      id="same-as-shipping" name="same-as-shipping" type="checkbox" />
+                    <label class="ml-2 block text-sm text-muted-light dark:text-muted-dark" for="same-as-shipping">Usar
+                      la misma que la dirección de envío</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="flex justify-end pt-6">
+              <button
+                class="bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark transition-all duration-300"
+                type="submit">
+                Guardar cambios
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../main.js"></script>
+</body>
+
+</html>

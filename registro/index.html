@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TiendaVirtual</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Public+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#13a4ec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+            "foreground-light": "#111618",
+            "foreground-dark": "#f6f7f8",
+            "subtle-light": "#617c89",
+            "subtle-dark": "#a1b3bb",
+            "border-light": "#dbe2e6",
+            "border-dark": "#30404a"
+          },
+          fontFamily: {
+            "display": ["Public Sans"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-foreground-light dark:text-foreground-dark">
+<div class="flex flex-col min-h-screen">
+<header class="border-b border-border-light dark:border-border-dark">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center gap-4">
+<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 6H42L36 24L42 42H6L12 24L6 6Z" fill="currentColor"></path>
+</svg>
+<h1 class="text-2xl font-bold">ShopOnline</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Inicio</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Productos</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Ofertas</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Contacto</a>
+</nav>
+<div class="flex items-center">
+<a class="bg-primary/10 dark:bg-primary/20 hover:bg-primary/20 dark:hover:bg-primary/30 text-primary px-4 py-2 rounded-lg text-sm font-bold transition-colors" href="#">
+              Iniciar sesión
+            </a>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+<div class="w-full max-w-md space-y-8 bg-white dark:bg-background-dark p-8 rounded-xl shadow-lg border border-border-light dark:border-border-dark">
+<div>
+<h2 class="mt-6 text-center text-3xl font-extrabold text-foreground-light dark:text-foreground-dark">
+            Crear una cuenta
+          </h2>
+<p class="mt-2 text-center text-sm text-subtle-light dark:text-subtle-dark">
+            ¿Ya tienes una cuenta?
+            <a class="font-medium text-primary hover:text-primary/80" href="#">
+              Inicia sesión
+            </a>
+</p>
+</div>
+<form action="#" class="mt-8 space-y-6" method="POST">
+<div class="rounded-lg -space-y-px">
+<div>
+<label class="sr-only" for="name">Nombre</label>
+<input class="appearance-none rounded-none relative block w-full px-3 py-3 border border-border-light dark:border-border-dark placeholder-subtle-light dark:placeholder-subtle-dark text-foreground-light dark:text-foreground-dark rounded-t-lg focus:outline-none focus:ring-primary focus:border-primary focus:z-10 sm:text-sm bg-background-light dark:bg-background-dark" id="name" name="name" placeholder="Nombre" required="" type="text"/>
+</div>
+<div>
+<label class="sr-only" for="email-address">Correo electrónico</label>
+<input autocomplete="email" class="appearance-none rounded-none relative block w-full px-3 py-3 border border-border-light dark:border-border-dark placeholder-subtle-light dark:placeholder-subtle-dark text-foreground-light dark:text-foreground-dark focus:outline-none focus:ring-primary focus:border-primary focus:z-10 sm:text-sm bg-background-light dark:bg-background-dark" id="email-address" name="email" placeholder="Correo electrónico" required="" type="email"/>
+</div>
+<div>
+<label class="sr-only" for="password">Contraseña</label>
+<input autocomplete="new-password" class="appearance-none rounded-none relative block w-full px-3 py-3 border border-border-light dark:border-border-dark placeholder-subtle-light dark:placeholder-subtle-dark text-foreground-light dark:text-foreground-dark focus:outline-none focus:ring-primary focus:border-primary focus:z-10 sm:text-sm bg-background-light dark:bg-background-dark" id="password" name="password" placeholder="Contraseña" required="" type="password"/>
+</div>
+<div>
+<label class="sr-only" for="confirm-password">Confirmar contraseña</label>
+<input autocomplete="new-password" class="appearance-none rounded-none relative block w-full px-3 py-3 border border-border-light dark:border-border-dark placeholder-subtle-light dark:placeholder-subtle-dark text-foreground-light dark:text-foreground-dark rounded-b-lg focus:outline-none focus:ring-primary focus:border-primary focus:z-10 sm:text-sm bg-background-light dark:bg-background-dark" id="confirm-password" name="confirm-password" placeholder="Confirmar contraseña" required="" type="password"/>
+</div>
+</div>
+<div>
+<button class="group relative w-full flex justify-center py-3 px-4 border border-transparent text-sm font-medium rounded-lg text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary" type="submit">
+              Registrarse
+            </button>
+</div>
+</form>
+</div>
+</main>
+</div>
+
+</body></html>

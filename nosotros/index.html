@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>TiendaVirtual</title>
+  <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap"
+    rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#13a4ec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            display: ["Public Sans"],
+          },
+          borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display">
+  <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+    <header class="bg-background-light dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-20 shadow-sm">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <div class="flex items-center gap-8">
+            <a class="flex items-center gap-2 text-gray-900 dark:text-white" href="/template-ecommerce-tiendavirtual/">
+              <span class="material-symbols-outlined text-primary text-3xl"> store </span>
+              <span class="text-xl font-bold">TiendaVirtual</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-6" id="navMenu">
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/">Inicio</a>
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/productos/">Productos</a>
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/nosotros/">Sobre nosotros</a>
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/contacto/">Contacto</a>
+            </nav>
+          </div>
+          <div class="flex items-center gap-4">
+            <a href="/template-ecommerce-tiendavirtual/carrito/"
+              class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors relative">
+              <span class="material-symbols-outlined"> shopping_cart </span>
+              <span
+                class="absolute -top-1 -right-1 bg-primary text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">2</span>
+            </a>
+            <a href="/template-ecommerce-tiendavirtual/perfil/">
+              <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC-NroEc3eMxYsYcF0e5_KY9r0fqohI39zuFlgnzqJtRpHe2ua-qVd0qmLmb-VRP3MOxh12fu775FQjDcPYV-dWppztGARWCnd07dyIrCdURMllKfsqPLsgfqIuKuFVcq2yaHuSDOUrr8whaQ1NVHu0nGVMWh-3LQenrsj0HeAFGEFLM0xkVculIsCfsQbbF5MN80xoQbXlY_nM42LIrxiIt7WBsU87cEeBWOHTYa_r7O_lgNSJWvwV6FZMJyWftX74zPE5D4aHwZo");'>
+              </div>
+            </a>
+            <button class="md:hidden text-gray-900 dark:text-white" id="btnMenu">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="flex-1">
+      <div class="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+        <div class="space-y-12">
+          <div class="text-center">
+            <h1 class="text-4xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-5xl lg:text-6xl">Sobre
+              Nosotros</h1>
+            <p class="mx-auto mt-6 max-w-3xl text-lg text-gray-600 dark:text-gray-300">
+              En TiendaVirtual, creemos en la magia de encontrar todo lo que necesitas en un solo lugar. Desde juguetes que
+              despiertan la imaginación hasta ropa que expresa tu estilo, y
+              artículos para el hogar que transforman tu espacio, nuestra tienda es un universo de posibilidades.
+            </p>
+          </div>
+          <div class="space-y-8">
+            <h2 class="text-3xl font-bold text-gray-900 dark:text-white">Nuestra Historia</h2>
+            <p class="text-gray-600 dark:text-gray-300">
+              TiendaVirtual nació de un sueño compartido por un grupo de amigos apasionados por el comercio minorista y la
+              satisfacción del cliente. Comenzamos como una pequeña tienda
+              local, pero nuestra visión siempre fue más grande. Con el tiempo, crecimos gracias a la confianza de
+              nuestros clientes y a nuestro compromiso con la excelencia. Hoy,
+              somos una tienda en línea que llega a hogares en todo el país, manteniendo la misma pasión y dedicación
+              que nos impulsaron desde el principio.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 grid-rows-2 gap-4 sm:grid-cols-3 lg:gap-6">
+            <div class="col-span-2 row-span-2 rounded-xl bg-cover bg-center sm:col-span-1 h-auto"
+              style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDcjO718VEUiryXhTq5H70YWX8SCqk_2ZfHhiJe0CYPiCF_pyEgTxHU40TbQTwbjEvzvDz4r-kV6Flqe0Ck4dp-WE-dX39a0_DyhYsnHCJ1snNmFc7LPNnBcFYbXzRFtOej_fjh8Yu0c3cl81bGpS2ZmRso1ZkUHPVh1t0rT5xLfzj_hRktYGkVtpig-q-XfAwCgx2_6motyBph5L37RBZJ5SNlV_fVqmt_NhrkaiGG6zl5pob2ETjbOPIxu5l7ZkVvoYUbBUS6dJg");'>
+            </div>
+            <div class="col-span-2 h-64 rounded-xl bg-cover bg-center h-40"
+              style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCS8AbGR1s8hk1mYKXoy5OzzuULdq_-NJD8k1crbv_XuASFkE5-Y94w1amKQ3qljYSOITVQFAecD2CAf6SH3Yg8yfk02svzcvrMkGDTTjVEDZVsx0xEOOMiJzdSjRtvPXcu0K_-UQ4c4H_BTRiSCgSQI63-fknxHqlTN9UvFQzP1yXzhEv-CkLVPxcFl4pJfi5IkePUNw7FVBDdSrSY8Mtp9DIs0artXFdEujOUQQ8lxnBk6VPAHT7XGA3Ty6yOJrCkmMB2NCHYJvI");'>
+            </div>
+            <div class="col-span-2 h-64 rounded-xl bg-cover bg-center h-40"
+              style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAnoRqUdZmb98c72QlRkq7yMABU-wGyLjJURAKFo58OeMfx2LUSSW9xBzuJ7ezI0J73OciNKm4kMlOqNEB7P10C3z1gBhRpv1gJqS4tzxlu_tLWcqWvOCb49lOZ9VtFtKPlJqQiK_5Sx_iV-jh7LPAWOI7OpDMKa15O0IJZIPdCgQ5ObnRPdcHEjuN_uwdGQrtTXKh_J9nlEuu2eSRcnERTQjQ-QOcopWqV6K0u7WTBpXfDUJnCn4S0xyssCD_06Yhad7fOl9CfbnI");'>
+            </div>
+          </div>
+          <div class="space-y-8">
+            <h2 class="text-3xl font-bold text-gray-900 dark:text-white">Misión y Valores</h2>
+            <div class="grid grid-cols-1 gap-8 md:grid-cols-2">
+              <div>
+                <h3 class="text-xl font-semibold text-gray-900 dark:text-white">Misión</h3>
+                <p class="mt-2 text-gray-600 dark:text-gray-300">
+                  Nuestra misión es simple: ofrecer una experiencia de compra en línea inigualable, donde la calidad, la
+                  variedad y el servicio al cliente se unen para superar las
+                  expectativas. Queremos ser tu destino preferido para encontrar productos que te inspiren, te diviertan
+                  y te hagan la vida más fácil.
+                </p>
+              </div>
+              <div>
+                <h3 class="text-xl font-semibold text-gray-900 dark:text-white">Valores</h3>
+                <ul class="mt-2 list-disc space-y-2 pl-5 text-gray-600 dark:text-gray-300">
+                  <li><span class="font-semibold text-gray-800 dark:text-gray-100">Calidad:</span> Seleccionamos
+                    cuidadosamente cada producto para asegurar que cumpla con nuestros altos estándares.</li>
+                  <li><span class="font-semibold text-gray-800 dark:text-gray-100">Variedad:</span> Ofrecemos una amplia
+                    gama de productos para satisfacer todos los gustos y necesidades.</li>
+                  <li><span class="font-semibold text-gray-800 dark:text-gray-100">Servicio al Cliente:</span> Nos
+                    esforzamos por brindar un servicio excepcional, desde la navegación hasta la entrega.</li>
+                  <li><span class="font-semibold text-gray-800 dark:text-gray-100">Innovación:</span> Buscamos
+                    constantemente nuevas formas de mejorar y sorprender a nuestros clientes.</li>
+                  <li><span class="font-semibold text-gray-800 dark:text-gray-100">Comunidad:</span> Valoramos la
+                    relación con nuestros clientes y construimos una comunidad en torno a nuestra marca.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+     <footer class="bg-background-light dark:bg-background-dark/80 border-t border-gray-200 dark:border-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center text-sm text-gray-500 dark:text-gray-400">
+            <p>© 2025 Templates Market. Todos los derechos reservados.</p>
+        </div>
+      </footer>
+  </div>
+  <script src="../main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>TiendaVirtual</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#13a4ec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            display: ["Public Sans"],
+          },
+          borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+  <div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+    <div class="flex h-full grow flex-col">
+      <header class="bg-background-light dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-20 shadow-sm">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <div class="flex items-center gap-8">
+            <a class="flex items-center gap-2 text-gray-900 dark:text-white" href="/template-ecommerce-tiendavirtual/">
+              <span class="material-symbols-outlined text-primary text-3xl"> store </span>
+              <span class="text-xl font-bold">TiendaVirtual</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-6" id="navMenu">
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/">Inicio</a>
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/productos/">Productos</a>
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/nosotros/">Sobre nosotros</a>
+              <a class="text-sm font-medium hover:text-primary transition-colors" href="/template-ecommerce-tiendavirtual/contacto/">Contacto</a>
+            </nav>
+          </div>
+          <div class="flex items-center gap-4">
+            <a href="/template-ecommerce-tiendavirtual/carrito/"
+              class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors relative">
+              <span class="material-symbols-outlined"> shopping_cart </span>
+              <span
+                class="absolute -top-1 -right-1 bg-primary text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">2</span>
+            </a>
+            <a href="/template-ecommerce-tiendavirtual/perfil/">
+              <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC-NroEc3eMxYsYcF0e5_KY9r0fqohI39zuFlgnzqJtRpHe2ua-qVd0qmLmb-VRP3MOxh12fu775FQjDcPYV-dWppztGARWCnd07dyIrCdURMllKfsqPLsgfqIuKuFVcq2yaHuSDOUrr8whaQ1NVHu0nGVMWh-3LQenrsj0HeAFGEFLM0xkVculIsCfsQbbF5MN80xoQbXlY_nM42LIrxiIt7WBsU87cEeBWOHTYa_r7O_lgNSJWvwV6FZMJyWftX74zPE5D4aHwZo");'>
+              </div>
+            </a>
+            <button class="md:hidden text-gray-900 dark:text-white" id="btnMenu">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+      <main class="flex-1 px-4 sm:px-6 lg:px-10 py-8 lg:py-12">
+        <div class="mx-auto max-w-4xl">
+          <div class="mb-8">
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-gray-900 dark:text-white">Política de Privacidad</h1>
+            <p class="mt-2 text-gray-500 dark:text-gray-400">Última actualización: 1 de agosto de 2024</p>
+          </div>
+          <div class="space-y-8 text-gray-700 dark:text-gray-300">
+            <div class="prose dark:prose-invert max-w-none">
+              <h2 class="text-xl font-bold text-gray-900 dark:text-white">1. Información que Recopilamos</h2>
+              <p>
+                Recopilamos información personal cuando usted interactúa con nuestra tienda en línea. Esto incluye datos
+                como su nombre, dirección de correo electrónico, número de teléfono, dirección de envío y detalles de
+                pago. También recopilamos información sobre su actividad en nuestro sitio, como las páginas que visita y
+                los productos que ve.
+              </p>
+              <h2 class="text-xl font-bold text-gray-900 dark:text-white">2. Uso de su Información</h2>
+              <p>
+                Utilizamos su información para procesar sus pedidos, comunicarnos con usted sobre sus compras, mejorar
+                nuestros servicios y personalizar su experiencia de compra. Podemos enviarle correos electrónicos
+                promocionales sobre nuevos productos y ofertas especiales, pero siempre podrá optar por no recibirlos.
+              </p>
+              <h2 class="text-xl font-bold text-gray-900 dark:text-white">3. Compartir su Información</h2>
+              <p>
+                No vendemos ni alquilamos su información personal a terceros. Compartimos su información con proveedores
+                de servicios que nos ayudan a operar nuestra tienda en línea, como procesadores de pagos y empresas de
+                envío. Estos proveedores están obligados a proteger su información y solo pueden usarla para los fines
+                especificados.
+              </p>
+              <h2 class="text-xl font-bold text-gray-900 dark:text-white">4. Seguridad de su Información</h2>
+              <p>
+                Tomamos medidas para proteger su información personal, incluyendo el uso de tecnología de encriptación
+                para proteger los datos de pago. Sin embargo, ninguna transmisión de datos por Internet es completamente
+                segura, y no podemos garantizar la seguridad absoluta de su información.
+              </p>
+              <h2 class="text-xl font-bold text-gray-900 dark:text-white">5. Sus Derechos</h2>
+              <p>
+                Usted tiene derecho a acceder, corregir o eliminar su información personal. Si desea ejercer estos
+                derechos, por favor contáctenos a través de los datos proporcionados en la sección de contacto de
+                nuestro sitio web.
+              </p>
+              <h2 class="text-xl font-bold text-gray-900 dark:text-white">6. Cambios en esta Política</h2>
+              <p>
+                Podemos actualizar esta política de privacidad periódicamente. Le notificaremos sobre cualquier cambio
+                significativo publicando la nueva política en nuestro sitio web. Le recomendamos revisar esta política
+                regularmente para estar informado sobre cómo protegemos su información.
+              </p>
+            </div>
+          </div>
+        </div>
+      </main>
+      <footer class="bg-background-light dark:bg-background-dark/80 border-t border-gray-200 dark:border-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center text-sm text-gray-500 dark:text-gray-400">
+            <p>© 2025 Templates Market. Todos los derechos reservados.</p>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+</body>
+
+</html>

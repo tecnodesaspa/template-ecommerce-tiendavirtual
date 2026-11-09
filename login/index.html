@@ -1,12 +1,15 @@
 <!DOCTYPE html>
-<html lang="es"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>TiendaVirtual</title>
-<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<script>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>TiendaVirtual</title>
+  <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
     tailwind.config = {
       darkMode: "class",
       theme: {
@@ -19,59 +22,94 @@
           fontFamily: {
             "display": ["Public Sans"]
           },
-          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
         },
       },
     }
   </script>
-</head>
-<body class="bg-background-light dark:bg-background-dark font-display">
-<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
-<div class="flex h-full grow flex-col">
-<div class="flex flex-1 items-center justify-center p-4 sm:p-6 lg:p-8">
-<div class="w-full max-w-md space-y-8">
-<div class="text-center">
-<h1 class="text-3xl font-bold tracking-tight text-zinc-900 dark:text-white sm:text-4xl">Bienvenido de Nuevo</h1>
-<p class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">Inicia sesión para continuar con tu compra.</p>
-</div>
-<div class="bg-white dark:bg-background-dark shadow-xl rounded-xl p-8 space-y-6 border border-zinc-200 dark:border-zinc-700">
-<div class="space-y-4">
-<div>
-<label class="block text-sm font-medium text-zinc-700 dark:text-zinc-300" for="email">Correo electrónico o usuario</label>
-<div class="mt-1">
-<input autocomplete="email" class="block w-full appearance-none rounded-lg border border-zinc-300 dark:border-zinc-600 bg-white dark:bg-zinc-800 px-3 py-2 placeholder-zinc-400 dark:placeholder-zinc-500 shadow-sm focus:border-primary focus:outline-none focus:ring-primary sm:text-sm text-zinc-900 dark:text-white" id="email" name="email" required="" type="email"/>
-</div>
-</div>
-<div>
-<label class="block text-sm font-medium text-zinc-700 dark:text-zinc-300" for="password">Contraseña</label>
-<div class="mt-1">
-<input autocomplete="current-password" class="block w-full appearance-none rounded-lg border border-zinc-300 dark:border-zinc-600 bg-white dark:bg-zinc-800 px-3 py-2 placeholder-zinc-400 dark:placeholder-zinc-500 shadow-sm focus:border-primary focus:outline-none focus:ring-primary sm:text-sm text-zinc-900 dark:text-white" id="password" name="password" required="" type="password"/>
-</div>
-</div>
-</div>
-<div class="flex items-center justify-end">
-<div class="text-sm">
-<a class="font-medium text-primary hover:text-primary/80" href="#">¿Olvidaste tu contraseña?</a>
-</div>
-</div>
-<div>
-<button class="flex w-full justify-center rounded-lg bg-primary py-2 px-4 text-sm font-semibold text-white shadow-sm hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" type="submit">Iniciar Sesión</button>
-</div>
-<div class="relative">
-<div aria-hidden="true" class="absolute inset-0 flex items-center">
-<div class="w-full border-t border-zinc-300 dark:border-zinc-700"></div>
-</div>
-<div class="relative flex justify-center text-sm">
-<span class="bg-white dark:bg-background-dark px-2 text-zinc-500 dark:text-zinc-400">O</span>
-</div>
-</div>
-<div class="text-center text-sm text-zinc-600 dark:text-zinc-400">
-              ¿No tienes una cuenta? <a class="font-medium text-primary hover:text-primary/80" href="#">Regístrate</a>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
+<style>
+/* Responsive layout: preserve content and keep controls within the viewport. */
+:where(main, section, article, aside, header, footer, nav, form, fieldset, .flex > *, .grid > *) { min-width: 0; }
+img, video, iframe { max-width: 100%; }
+:where(input, select, textarea) { max-width: 100%; }
+:where(p, h1, h2, h3, a, label) { overflow-wrap: break-word; }
+@media (max-width: 767px) {
+  .px-40, .px-20, .px-16, .px-12, .px-10 { padding-left: 1rem !important; padding-right: 1rem !important; }
+  [class*="min-w-["] { min-width: 0 !important; }
+  table { display: block; max-width: 100%; overflow-x: auto; }
+  .toast-notification { max-width: calc(100vw - 2rem); right: 1rem; }
+}
 
-</body></html>
+/* Tablet navigation, footer wrapping, and decorative accents. */
+.material-symbols-outlined { flex-shrink: 0; overflow-wrap: normal; white-space: nowrap; }
+footer li, footer a { overflow-wrap: anywhere; }
+@media (max-width: 1023px) {
+  footer .md\:grid-cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .absolute.-right-6 { right: 0; }
+}
+</style>
+<meta name="currency" content="CLP">
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display">
+  <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <div class="flex h-full grow flex-col">
+      <div class="flex flex-1 items-center justify-center p-4 sm:p-6 lg:p-8">
+        <div class="w-full max-w-md space-y-8">
+          <div class="text-center">
+            <h1 class="text-3xl font-bold tracking-tight text-zinc-900 dark:text-white sm:text-4xl">Bienvenido de Nuevo
+            </h1>
+            <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">Inicia sesión para continuar con tu compra.</p>
+          </div>
+          <div
+            class="bg-white dark:bg-background-dark shadow-xl rounded-xl p-8 space-y-6 border border-zinc-200 dark:border-zinc-700">
+            <div class="space-y-4">
+              <div>
+                <label class="block text-sm font-medium text-zinc-700 dark:text-zinc-300" for="email">Correo electrónico
+                  o usuario</label>
+                <div class="mt-1">
+                  <input autocomplete="email"
+                    class="block w-full appearance-none rounded-lg border border-zinc-300 dark:border-zinc-600 bg-white dark:bg-zinc-800 px-3 py-2 placeholder-zinc-400 dark:placeholder-zinc-500 shadow-sm focus:border-primary focus:outline-none focus:ring-primary sm:text-sm text-zinc-900 dark:text-white"
+                    id="email" name="email" required="" type="email" />
+                </div>
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-zinc-700 dark:text-zinc-300"
+                  for="password">Contraseña</label>
+                <div class="mt-1">
+                  <input autocomplete="current-password"
+                    class="block w-full appearance-none rounded-lg border border-zinc-300 dark:border-zinc-600 bg-white dark:bg-zinc-800 px-3 py-2 placeholder-zinc-400 dark:placeholder-zinc-500 shadow-sm focus:border-primary focus:outline-none focus:ring-primary sm:text-sm text-zinc-900 dark:text-white"
+                    id="password" name="password" required="" type="password" />
+                </div>
+              </div>
+            </div>
+            <div class="flex items-center justify-end">
+              <div class="text-sm">
+                <a class="font-medium text-primary hover:text-primary/80" href="#">¿Olvidaste tu contraseña?</a>
+              </div>
+            </div>
+            <div>
+              <button
+                class="flex w-full justify-center rounded-lg bg-primary py-2 px-4 text-sm font-semibold text-white shadow-sm hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                type="submit">Iniciar Sesión</button>
+            </div>
+            <div class="relative">
+              <div aria-hidden="true" class="absolute inset-0 flex items-center">
+                <div class="w-full border-t border-zinc-300 dark:border-zinc-700"></div>
+              </div>
+              <div class="relative flex justify-center text-sm">
+                <span class="bg-white dark:bg-background-dark px-2 text-zinc-500 dark:text-zinc-400">O</span>
+              </div>
+            </div>
+            <div class="text-center text-sm text-zinc-600 dark:text-zinc-400">
+              ¿No tienes una cuenta? <a class="font-medium text-primary hover:text-primary/80" href="#">Regístrate</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>

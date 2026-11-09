@@ -42,6 +42,28 @@
     }
   </style>
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+<style>
+/* Responsive layout: preserve content and keep controls within the viewport. */
+:where(main, section, article, aside, header, footer, nav, form, fieldset, .flex > *, .grid > *) { min-width: 0; }
+img, video, iframe { max-width: 100%; }
+:where(input, select, textarea) { max-width: 100%; }
+:where(p, h1, h2, h3, a, label) { overflow-wrap: break-word; }
+@media (max-width: 767px) {
+  .px-40, .px-20, .px-16, .px-12, .px-10 { padding-left: 1rem !important; padding-right: 1rem !important; }
+  [class*="min-w-["] { min-width: 0 !important; }
+  table { display: block; max-width: 100%; overflow-x: auto; }
+  .toast-notification { max-width: calc(100vw - 2rem); right: 1rem; }
+}
+
+/* Tablet navigation, footer wrapping, and decorative accents. */
+.material-symbols-outlined { flex-shrink: 0; overflow-wrap: normal; white-space: nowrap; }
+footer li, footer a { overflow-wrap: anywhere; }
+@media (max-width: 1023px) {
+  footer .md\:grid-cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .absolute.-right-6 { right: 0; }
+}
+</style>
+<meta name="currency" content="CLP">
 </head>
 
 <body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
@@ -126,7 +148,7 @@
                   </div>
                   <div>
                     <p class="font-semibold text-gray-800 dark:text-gray-100">Pedido #123456</p>
-                    <p class="text-sm text-gray-500 dark:text-gray-400">15 de Enero, 2024 - Total: $85.00</p>
+                    <p class="text-sm text-gray-500 dark:text-gray-400">15 de Enero, 2024 - Total: $85.000</p>
                   </div>
                 </div>
                 <div class="flex items-center gap-2">
@@ -149,7 +171,7 @@
                   </div>
                   <div>
                     <p class="font-semibold text-gray-800 dark:text-gray-100">Pedido #789012</p>
-                    <p class="text-sm text-gray-500 dark:text-gray-400">2 de Febrero, 2024 - Total: $120.00</p>
+                    <p class="text-sm text-gray-500 dark:text-gray-400">2 de Febrero, 2024 - Total: $120.000</p>
                   </div>
                 </div>
                 <div class="flex items-center gap-2">
@@ -171,7 +193,7 @@
                   </div>
                   <div>
                     <p class="font-semibold text-gray-800 dark:text-gray-100">Pedido #345678</p>
-                    <p class="text-sm text-gray-500 dark:text-gray-400">28 de Diciembre, 2023 - Total: $50.00</p>
+                    <p class="text-sm text-gray-500 dark:text-gray-400">28 de Diciembre, 2023 - Total: $50.000</p>
                   </div>
                 </div>
                 <div class="flex items-center gap-2">

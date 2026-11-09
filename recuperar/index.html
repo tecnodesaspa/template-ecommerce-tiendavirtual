@@ -1,11 +1,13 @@
 <!DOCTYPE html>
-<html lang="es"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>TiendaVirtual</title>
-<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
-<style type="text/tailwindcss">
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>TiendaVirtual</title>
+    <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+    <style type="text/tailwindcss">
         @layer base {
             :root {
                 --primary: 19 164 236;
@@ -14,7 +16,7 @@
             }
         }
     </style>
-<script>
+    <script>
         tailwind.config = {
             darkMode: "class",
             theme: {
@@ -37,47 +39,81 @@
             },
         }
     </script>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+<style>
+/* Responsive layout: preserve content and keep controls within the viewport. */
+:where(main, section, article, aside, header, footer, nav, form, fieldset, .flex > *, .grid > *) { min-width: 0; }
+img, video, iframe { max-width: 100%; }
+:where(input, select, textarea) { max-width: 100%; }
+:where(p, h1, h2, h3, a, label) { overflow-wrap: break-word; }
+@media (max-width: 767px) {
+  .px-40, .px-20, .px-16, .px-12, .px-10 { padding-left: 1rem !important; padding-right: 1rem !important; }
+  [class*="min-w-["] { min-width: 0 !important; }
+  table { display: block; max-width: 100%; overflow-x: auto; }
+  .toast-notification { max-width: calc(100vw - 2rem); right: 1rem; }
+}
+
+/* Tablet navigation, footer wrapping, and decorative accents. */
+.material-symbols-outlined { flex-shrink: 0; overflow-wrap: normal; white-space: nowrap; }
+footer li, footer a { overflow-wrap: anywhere; }
+@media (max-width: 1023px) {
+  footer .md\:grid-cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .absolute.-right-6 { right: 0; }
+}
+</style>
+<meta name="currency" content="CLP">
 </head>
+
 <body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
-<div class="flex flex-col min-h-screen">
-<header class="w-full">
-<div class="container mx-auto px-4">
-<div class="flex items-center justify-between py-4 border-b border-gray-200 dark:border-gray-700">
-<div class="flex items-center gap-3">
-<div class="w-8 h-8 text-primary">
-<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M6 6H42L36 24L42 42H6L12 24L6 6Z" fill="currentColor"></path></svg>
-</div>
-<h2 class="text-xl font-bold">ShopOnline</h2>
-</div>
-</div>
-</div>
-</header>
-<main class="flex-grow flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
-<div class="w-full max-w-md space-y-8">
-<div class="text-center">
-<h2 class="text-3xl font-extrabold text-gray-900 dark:text-white">¿Olvidaste tu contraseña?</h2>
-<p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
-                        Ingresa el correo electrónico asociado a tu cuenta y te enviaremos instrucciones para restablecerla.
+    <div class="flex flex-col min-h-screen">
+        <header class="w-full">
+            <div class="container mx-auto px-4">
+                <div class="flex items-center justify-between py-4 border-b border-gray-200 dark:border-gray-700">
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 text-primary">
+                            <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 6H42L36 24L42 42H6L12 24L6 6Z" fill="currentColor"></path>
+                            </svg>
+                        </div>
+                        <h2 class="text-xl font-bold">ShopOnline</h2>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="flex-grow flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+            <div class="w-full max-w-md space-y-8">
+                <div class="text-center">
+                    <h2 class="text-3xl font-extrabold text-gray-900 dark:text-white">¿Olvidaste tu contraseña?</h2>
+                    <p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                        Ingresa el correo electrónico asociado a tu cuenta y te enviaremos instrucciones para
+                        restablecerla.
                     </p>
-</div>
-<form action="#" class="mt-8 space-y-6" method="POST">
-<div class="rounded-lg shadow-sm -space-y-px">
-<div>
-<label class="sr-only" for="email-address">Correo electrónico</label>
-<input autocomplete="email" class="appearance-none rounded-lg relative block w-full px-3 py-3 border border-gray-300 dark:border-gray-600 placeholder-gray-500 dark:placeholder-gray-400 text-gray-900 dark:text-white bg-white dark:bg-gray-800 focus:outline-none focus:ring-primary focus:border-primary focus:z-10 sm:text-sm" id="email-address" name="email" placeholder="Correo electrónico" required="" type="email"/>
-</div>
-</div>
-<div>
-<button class="group relative w-full flex justify-center py-3 px-4 border border-transparent text-sm font-medium rounded-lg text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary" type="submit">
+                </div>
+                <form action="#" class="mt-8 space-y-6" method="POST">
+                    <div class="rounded-lg shadow-sm -space-y-px">
+                        <div>
+                            <label class="sr-only" for="email-address">Correo electrónico</label>
+                            <input autocomplete="email"
+                                class="appearance-none rounded-lg relative block w-full px-3 py-3 border border-gray-300 dark:border-gray-600 placeholder-gray-500 dark:placeholder-gray-400 text-gray-900 dark:text-white bg-white dark:bg-gray-800 focus:outline-none focus:ring-primary focus:border-primary focus:z-10 sm:text-sm"
+                                id="email-address" name="email" placeholder="Correo electrónico" required=""
+                                type="email" />
+                        </div>
+                    </div>
+                    <div>
+                        <button
+                            class="group relative w-full flex justify-center py-3 px-4 border border-transparent text-sm font-medium rounded-lg text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
+                            type="submit">
                             Enviar
                         </button>
-</div>
-</form>
-</div>
-</main>
-</div>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
 
-</body></html>
+</body>
+
+</html>

@@ -29,6 +29,28 @@
       },
     }
   </script>
+<style>
+/* Responsive layout: preserve content and keep controls within the viewport. */
+:where(main, section, article, aside, header, footer, nav, form, fieldset, .flex > *, .grid > *) { min-width: 0; }
+img, video, iframe { max-width: 100%; }
+:where(input, select, textarea) { max-width: 100%; }
+:where(p, h1, h2, h3, a, label) { overflow-wrap: break-word; }
+@media (max-width: 767px) {
+  .px-40, .px-20, .px-16, .px-12, .px-10 { padding-left: 1rem !important; padding-right: 1rem !important; }
+  [class*="min-w-["] { min-width: 0 !important; }
+  table { display: block; max-width: 100%; overflow-x: auto; }
+  .toast-notification { max-width: calc(100vw - 2rem); right: 1rem; }
+}
+
+/* Tablet navigation, footer wrapping, and decorative accents. */
+.material-symbols-outlined { flex-shrink: 0; overflow-wrap: normal; white-space: nowrap; }
+footer li, footer a { overflow-wrap: anywhere; }
+@media (max-width: 1023px) {
+  footer .md\:grid-cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .absolute.-right-6 { right: 0; }
+}
+</style>
+<meta name="currency" content="CLP">
 </head>
 
 <body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
@@ -96,7 +118,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
               <div class="border-2 border-primary rounded-lg p-4 bg-primary/5 dark:bg-primary/10 relative">
                 <p class="font-bold text-gray-800 dark:text-gray-100">Casa</p>
-                <p class="text-gray-600 dark:text-gray-300">Calle Falsa 123, Springfield, SP 12345</p>
+                <p class="text-gray-600 dark:text-gray-300">Av. Providencia 123, Santiago, Chile</p>
                 <span class="material-symbols-outlined absolute top-3 right-3 text-primary">check_circle</span>
               </div>
               <div
@@ -135,7 +157,7 @@
                     for="ciudad">Ciudad</label>
                   <input
                     class="w-full rounded border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 focus:ring-primary focus:border-primary text-gray-800 dark:text-gray-200"
-                    id="ciudad" type="text" value="Springfield" />
+                    id="ciudad" type="text" value="Santiago" />
                 </div>
                 <div>
                   <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1" for="estado">Estado /
@@ -149,7 +171,7 @@
                     Postal</label>
                   <input
                     class="w-full rounded border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 focus:ring-primary focus:border-primary text-gray-800 dark:text-gray-200"
-                    id="cp" type="text" value="12345" />
+                    id="cp" type="text" value="7500000" />
                 </div>
               </div>
               <div class="flex items-center">
@@ -177,7 +199,7 @@
                     <p class="text-sm text-gray-500 dark:text-gray-400">Entrega estimada: 3-5 días hábiles</p>
                   </div>
                 </div>
-                <p class="text-gray-800 dark:text-gray-200 font-bold">$5.00</p>
+                <p class="text-gray-800 dark:text-gray-200 font-bold">$5.000</p>
               </label>
               <label
                 class="flex justify-between items-center bg-gray-100/50 dark:bg-gray-900/50 p-4 rounded-lg border border-gray-200 dark:border-gray-700 has-[:checked]:border-primary has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10 cursor-pointer transition-all"
@@ -191,7 +213,7 @@
                     <p class="text-sm text-gray-500 dark:text-gray-400">Entrega estimada: 1-2 días hábiles</p>
                   </div>
                 </div>
-                <p class="text-gray-800 dark:text-gray-200 font-bold">$15.00</p>
+                <p class="text-gray-800 dark:text-gray-200 font-bold">$15.000</p>
               </label>
               <label
                 class="flex justify-between items-center bg-gray-100/50 dark:bg-gray-900/50 p-4 rounded-lg border border-gray-200 dark:border-gray-700 has-[:checked]:border-primary has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10 cursor-pointer transition-all"
@@ -202,7 +224,7 @@
                     id="gratis" name="envio" type="radio" />
                   <div>
                     <p class="font-medium text-gray-700 dark:text-gray-200">Envío Gratuito</p>
-                    <p class="text-sm text-gray-500 dark:text-gray-400">Pedidos superiores a $50. Entrega: 5-7 días</p>
+                    <p class="text-sm text-gray-500 dark:text-gray-400">Pedidos superiores a $50.000. Entrega: 5-7 días</p>
                   </div>
                 </div>
                 <p class="text-green-600 dark:text-green-400 font-bold">Gratis</p>
